@@ -42,7 +42,7 @@ services:
 
   ################################################################################
 
-  cdp-node-backend-template:
+  david-test:
     build:
       context: .
       target: development
